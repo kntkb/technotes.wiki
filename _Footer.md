@@ -1,2 +1,1 @@
-- [exmol: Explaining why that molecule](https://github.com/ur-whitelab/exmol)
-- [evopro](https://github.com/Kuhlman-Lab/evopro)
+List of codes with particular interest
